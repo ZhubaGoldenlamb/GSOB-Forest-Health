@@ -17,9 +17,10 @@ to examine canopy stress associated with the **goldspotted oak borer
 
 ## Explore the Project
 
+## Explore the Project
+
 - [Interactive StoryMap](https://storymaps.arcgis.com/stories/f582b99879e34633a820c8c3b82c0b20) — maps, methods, findings, and project context
-- [View the Python notebook on GitHub](./Final_GSOB_Final_Project_ZG.ipynb) — code and saved outputs
-- [Open in Google Colab](https://colab.research.google.com/drive/1jxv2Gjkr7Q2VlinR7jrI0U5qugtJ_Xw9?usp=sharing) — explore the notebook in a browser
+- [Python notebook in Google Colab](https://colab.research.google.com/drive/1jxv2Gjkr7Q2VlinR7jrI0U5qugtJ_Xw9?usp=sharing) — code, statistical analysis, and visualizations
 
 ---
 
