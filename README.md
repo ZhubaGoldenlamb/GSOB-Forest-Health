@@ -94,12 +94,6 @@ This analysis translates remotely sensed classifications into quantitative area 
 
 Compared distances from 123 confirmed GSOB observations and 123 randomly generated points to remotely identified canopy-stress polygons.
 
-| Metric | Confirmed GSOB | Random points |
-|---|---:|---:|
-| Sample size | 123 | 123 |
-| Mean distance | 8.99 m | 12.01 m |
-| Median distance | 4.51 m | 6.41 m |
-
 **Mann–Whitney U test:** U = 6,469; p = 0.049548.
 
 The exploratory analysis identified a difference between the distance distributions at the conventional 0.05 significance threshold, subject to statistical assumptions and spatial sampling limitations.
