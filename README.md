@@ -183,6 +183,8 @@ The presentation will highlight regional LiDAR applications for forest health mo
 ---
 
 ## Technical Workflow
+<details>
+<summary><strong>View detailed methodology and data specifications</strong></summary>
 
 ### 1. Data Acquisition
 
@@ -233,6 +235,8 @@ Calculated distances from confirmed GSOB observations to the nearest canopy-stre
 ### 6. Field Verification
 
 Published canopy-stress polygons to ArcGIS Online and configured an ArcGIS Field Maps application for field navigation, observations, and photographic documentation.
+
+</details>
 
 ## Interpretation & Limitations
 
