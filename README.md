@@ -62,7 +62,7 @@ Traditional GSOB surveys require biologists to physically inspect individual oak
 
 As of December 2025, county biologists had surveyed 152 oak trees, approximately 37% of which were classified as infested.
 
-### Published Findings
+### My Solution
 
 Confirmed GSOB observations had an approximately **64% shorter mean distance** to mapped canopy-stress polygons than random comparison points.
 
