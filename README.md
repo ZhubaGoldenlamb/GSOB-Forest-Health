@@ -98,31 +98,6 @@ Compared distances from 123 confirmed GSOB observations and 123 randomly generat
 
 The exploratory analysis identified a difference between the distance distributions at the conventional 0.05 significance threshold, subject to statistical assumptions and spatial sampling limitations.
 
-### Ethical Considerations & Documentation
-
-<p align="center">
-  <img src="media/Colab_Ethical_Considerations.png" width="380" alt="Research notebook documenting field hazards, ethical considerations, and interpretation limitations">
-</p>
-
-Documented field safety, positional uncertainty, classification limitations, and responsible interpretation of remote sensing results.
-
-<details>
-<summary><strong>Model differences and notebook access requirements</strong></summary>
-
-The exploratory Google Colab model and final ArcGIS Pro model represent different implementations of the canopy-stress workflow.
-
-The Colab results should not be interpreted as the same results reported in the published paper. Imagery, thresholds, processing methods, and analytical inputs may differ.
-
-The published paper reports the final proximity comparison descriptively and does not establish statistical significance.
-
-The notebook's reported count of GSOB observations within 10 meters requires further verification and is not used as a research finding here.
-
-Running the notebook requires Google Earth Engine authentication, an appropriately configured project, and access to the input datasets.
-
-Sharing the notebook does not automatically provide access to private Earth Engine assets. Readers may need to supply their own datasets and update the asset paths.
-
-</details>
-
 ---
 
 ## Interactive ArcGIS StoryMap
