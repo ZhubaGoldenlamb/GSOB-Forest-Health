@@ -52,13 +52,6 @@ I also participated in a live technical discussion addressing GPS positional unc
 
 Hauser, K., **Goldenlamb, Z.**, and Sigala, H. (2026). Geospatial Approaches for Mapping and Monitoring Goldspotted Oak Borer Infestation and Forest Health in Los Angeles County, California. *International Archives of the Photogrammetry, Remote Sensing and Spatial Information Sciences*, L-M-2-2026, 73–78.
 
-| Project highlights | |
-|---|---:|
-| Pilot study area | 119 acres |
-| LiDAR point density | ~18.9 points/m² |
-| Canopy Height Model resolution | 1 meter |
-| Shorter mean distance to stress polygons for confirmed GSOB observations | 64% |
-
 ---
 
 ## Interactive ArcGIS StoryMap
