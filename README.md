@@ -236,16 +236,6 @@ Calculated distances from confirmed GSOB observations to the nearest canopy-stre
 
 Published canopy-stress polygons to ArcGIS Online and configured an ArcGIS Field Maps application for field navigation, observations, and photographic documentation.
 
-</details>
-
-## Interpretation & Limitations
-
-The workflow identifies potential GSOB-associated canopy stress rather than confirmed infestation of individual trees.
-
-Vegetation stress can result from multiple environmental factors. GPS uncertainty, imagery acquisition dates, sampling coverage, and classification thresholds influence the interpretation of results.
-
-Random comparison points are not confirmed healthy trees, and spatial association does not establish causation or individual-tree classification accuracy.
-
 ### Why Canopy-Cluster Analysis?
 
 I explored individual-tree classification using watershed-segmented canopy polygons.
@@ -281,10 +271,10 @@ Potential applications include invasive forest pest surveillance, urban forestry
 - Dr. Jon Ocón
 - Dr. Suzanne Perlitsh
 - Scott Winslow
+  
+The contributions described in this repository identify my individual role and technical workflow.
 
-## Collaboration & Responsible Sharing
-
-This was a collaborative master's research project. The contributions described in this repository identify my individual role and technical workflow rather than attributing all team outputs to me.
+</details>
 
 ---
 
