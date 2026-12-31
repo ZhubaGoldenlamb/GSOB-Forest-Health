@@ -174,7 +174,11 @@ Following EagleView's demonstration of aerial imagery measurement tools, I demon
 
 The presentation generated discussions about adapting the workflow to citrus greening surveillance, urban forestry, tree planting, and natural resource management in Orange County.
 
-**Project Impact:** This research provided Los Angeles County biologists with a repeatable, landscape-scale approach to prioritizing field surveys while demonstrating the broader potential of publicly available remote sensing data for invasive species management, urban forestry, and agricultural disease monitoring.
+---
+
+## Project Impact
+
+This research provided Los Angeles County biologists with a repeatable, landscape-scale approach to prioritizing field surveys while demonstrating the broader potential of publicly available remote sensing data for invasive species management, urban forestry, and agricultural disease monitoring.
 
 ---
 
