@@ -62,27 +62,9 @@ Traditional GSOB surveys require biologists to physically inspect individual oak
 
 As of December 2025, county biologists had surveyed 152 oak trees, approximately 37% of which were classified as infested.
 
-### My Solution
-
-I developed a landscape-scale screening workflow that integrates four complementary technologies:
-
-| Technology | Application |
-|---|---|
-| LiDAR | Measure vegetation height across the landscape |
-| Multispectral imagery | Identify reduced vegetation greenness |
-| Spatial statistics | Evaluate relationships with documented infestation |
-| Mobile GIS | Navigate to candidate areas and collect field observations |
-
 ### Published Findings
 
-| Comparison group | Sample size | Mean distance to stress polygons |
-|---|---:|---:|
-| Confirmed GSOB observations | 57 | 8.86 m |
-| Random comparison points | 57 | 24.44 m |
-
 Confirmed GSOB observations had an approximately **64% shorter mean distance** to mapped canopy-stress polygons than random comparison points.
-
-Preliminary field investigations identified standing dead trees and possible D-shaped GSOB exit holes near selected modeled stress areas.
 
 **Management application:** The workflow provides a repeatable approach for screening forest health, prioritizing field investigations, and extending monitoring beyond existing trail surveys.
 
