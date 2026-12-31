@@ -174,11 +174,7 @@ Following EagleView's demonstration of aerial imagery measurement tools, I demon
 
 The presentation generated discussions about adapting the workflow to citrus greening surveillance, urban forestry, tree planting, and natural resource management in Orange County.
 
-### Upcoming: USC LA Geospatial Summit — February 2027
-
-Selected to deliver a lightning talk at the **2027 LA Geospatial Summit**, hosted by the University of Southern California Spatial Sciences Institute.
-
-The presentation will highlight regional LiDAR applications for forest health monitoring, followed by a live panel discussion with industry professionals.
+**Project Impact:** This research provided Los Angeles County biologists with a repeatable, landscape-scale approach to prioritizing field surveys while demonstrating the broader potential of publicly available remote sensing data for invasive species management, urban forestry, and agricultural disease monitoring.
 
 ---
 
