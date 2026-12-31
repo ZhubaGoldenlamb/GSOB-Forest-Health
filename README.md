@@ -84,12 +84,6 @@ I developed an exploratory remote sensing workflow using Python, Google Earth En
   <img src="media/Colab_Canopy_Area.png" width="400" alt="Python-generated chart comparing total canopy area and potential canopy stress">
 </p>
 
-| Exploratory model metric | Result |
-|---|---:|
-| Total modeled canopy area | 169,687.91 m² |
-| Potential snag / stress canopy | 42,338.41 m² |
-| Canopy classified as potential stress | 24.95% |
-
 This analysis translates remotely sensed classifications into quantitative area measurements for environmental monitoring and resource management.
 
 ### Spatial Statistics
