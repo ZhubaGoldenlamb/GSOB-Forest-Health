@@ -182,17 +182,6 @@ The presentation will highlight regional LiDAR applications for forest health mo
 
 ---
 
-## My Technical Contributions
-
-- **LiDAR processing:** Acquired and processed high-density point clouds to generate terrain, surface, and canopy-height models in ArcGIS Pro.
-- **Remote sensing:** Integrated LiDAR and multispectral imagery to develop a landscape-scale canopy-stress detection workflow.
-- **Python programming:** Developed exploratory Google Earth Engine and Colab workflows for raster processing, spatial analysis, and quantitative visualization.
-- **Statistical analysis:** Evaluated proximity relationships using random comparison points, descriptive statistics, and the Mann–Whitney U test.
-- **Field validation:** Configured ArcGIS Field Maps and conducted GPS-referenced field investigations.
-- **Analytical problem-solving:** Adapted the model to accommodate GPS positional uncertainty and evaluated individual-tree classification alternatives.
-- **Project management:** Used Kanban, coordinated with county biologists, documented workflows, and supported data handoff.
-- **Research communication:** Developed an interactive StoryMap, coauthored a peer-reviewed publication, and presented findings at professional conferences.
-
 ## Technical Workflow
 
 ### 1. Data Acquisition
