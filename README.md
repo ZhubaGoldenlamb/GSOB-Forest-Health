@@ -1,111 +1,276 @@
 
 # GSOB Forest Health — Remote Sensing & Field Data
 
-**Using geospatial technology to monitor forest health, detect potential invasive pest damage, and improve field survey efficiency.**
+**Landscape-scale forest health monitoring using LiDAR, multispectral imagery, Python, and GIS.**
 
-This master's research project at California State University, Long Beach (CSULB), conducted in collaboration with Los Angeles County biologists, demonstrates how high-resolution LiDAR, multispectral imagery, spatial statistics, and mobile GIS can support forest health monitoring.
+I developed a remote sensing workflow in collaboration with Los Angeles County biologists to identify potential canopy stress associated with the goldspotted oak borer (GSOB), an invasive beetle responsible for widespread oak mortality in Southern California.
 
-My primary contribution was developing a landscape-scale remote sensing workflow to identify potential canopy stress associated with the goldspotted oak borer (GSOB), an invasive beetle responsible for widespread oak mortality in Southern California.
+By transforming publicly available aerial data into actionable maps, this research helps prioritize field investigations in areas where traditional tree surveys are difficult, hazardous, or time-intensive.
 
 **Role:** Graduate GIS Researcher  
 **Institution:** California State University, Long Beach  
-**Project partners:** Los Angeles County Department of Parks and Recreation and Fire Department  
+**Project partners:** Los Angeles County Parks and Recreation and Fire Department  
 **Research period:** August 2025–August 2026
 
-## Project Overview
-
-### The Challenge
-
-Los Angeles County biologists traditionally monitor GSOB by physically inspecting individual oak trees for signs of infestation.
-
-These surveys are time-intensive and often restricted to accessible trail corridors because of steep terrain, dense vegetation, poison oak, and hazardous standing dead trees.
-
-The County needed a more efficient way to assess potential canopy decline beyond existing field surveys.
-
-### My Solution
-
-I developed a remote sensing workflow that transforms publicly available LiDAR point clouds and multispectral aerial imagery into maps of potential canopy stress.
-
-The workflow integrates:
-
-- **LiDAR:** Measure vegetation height across an entire landscape.
-- **Multispectral imagery:** Identify areas of reduced vegetation greenness.
-- **Spatial statistics:** Evaluate relationships between modeled canopy stress and confirmed GSOB observations.
-- **Mobile GIS:** Direct field investigations and collect GPS-referenced observations.
-
-Rather than requiring biologists to inspect every tree individually, the model identifies candidate areas for targeted investigation.
-
-### Study Area
-
-**Marshall Canyon Regional Park — Los Angeles County, California**
-
-Marshall Canyon is a 119-acre regional park in the foothills north of Pomona.
-
-As of December 2025, county biologists had surveyed 152 oak trees, approximately 37% of which were classified as infested with GSOB.
-
-This concentration of documented observations made Marshall Canyon a valuable pilot site for developing and evaluating the canopy-stress workflow.
-
-## Key Findings
-
-The final ArcGIS Pro model combined LiDAR-derived canopy height and vegetation greenness to identify potential GSOB-associated canopy stress.
-
-| Validation metric | Result |
+| Key result | Value |
 |---|---:|
-| Mean distance from confirmed GSOB observations to modeled stress polygons | 8.86 m |
-| Mean distance from random comparison points to modeled stress polygons | 24.44 m |
-| Reduction in mean distance for confirmed GSOB observations | 64% |
+| Pilot study area | 119 acres |
+| LiDAR point density | ~18.9 points/m² |
+| Canopy Height Model resolution | 1 meter |
+| Shorter mean distance to stress polygons for confirmed GSOB observations | 64% |
 
-Confirmed GSOB observations were substantially closer to remotely identified canopy-stress areas than randomly generated points.
-
-Preliminary field investigations also identified standing dead oaks and possible D-shaped GSOB exit holes within several modeled canopy-stress areas.
-
-**Management application:** The workflow provides a repeatable method for prioritizing field investigations, evaluating potential forest decline, and extending monitoring into areas where comprehensive ground surveys are difficult.
-
-The results identify potential canopy stress rather than confirming individual-tree infestation.
+---
 
 ## Published Research
 
-The collaborative research was published in the **International Archives of the Photogrammetry, Remote Sensing and Spatial Information Sciences (ISPRS Archives)** in December 2026, following the ASPRS International Technical Symposium.
+**Peer-reviewed publication · ISPRS Archives · December 2026**
 
-> Hauser, K., **Goldenlamb, Z.**, and Sigala, H. (2026). Geospatial Approaches for Mapping and Monitoring Goldspotted Oak Borer Infestation and Forest Health in Los Angeles County, California. *International Archives of the Photogrammetry, Remote Sensing and Spatial Information Sciences*, L-M-2-2026, 73–78.
+<p align="center">
+  <a href="https://isprs-archives.copernicus.org/articles/L-M-2-2026/73/2026/">
+    <img src="media/ISPRS_Publication.png" width="650" alt="Published research paper on geospatial approaches for monitoring goldspotted oak borer infestation and forest health in Los Angeles County">
+  </a>
+</p>
 
-**[Read the peer-reviewed publication](https://isprs-archives.copernicus.org/articles/L-M-2-2026/73/2026/)**
+<p align="center">
+  <strong>Click the publication to read the paper or download the PDF.</strong>
+</p>
 
-The open-access publication includes the complete research methodology, results, discussion, and downloadable PDF.
+Hauser, K., **Goldenlamb, Z.**, and Sigala, H. (2026). Geospatial Approaches for Mapping and Monitoring Goldspotted Oak Borer Infestation and Forest Health in Los Angeles County, California. *International Archives of the Photogrammetry, Remote Sensing and Spatial Information Sciences*, L-M-2-2026, 73–78.
 
-## My Contributions
+---
 
-### Remote Sensing & Spatial Analysis
+## Interactive ArcGIS StoryMap
 
-- Acquired and processed high-density LARIAC LiDAR point clouds.
-- Generated terrain, surface, and canopy-height models in ArcGIS Pro.
-- Processed multispectral imagery and calculated vegetation indices.
-- Developed a threshold-based canopy-stress detection workflow.
-- Evaluated individual-tree crown segmentation and alternative classification approaches.
-- Adapted the analysis to accommodate positional uncertainty in existing field observations.
+**Geospatial Methods to Map and Monitor Goldspotted Oak Borer**
+
+I developed a public-facing StoryMap that communicates our research through interactive maps, field photography, scientific explanations, and visual storytelling.
+
+<a href="https://storymaps.arcgis.com/stories/f582b99879e34633a820c8c3b82c0b20">
+  <img src="media/StoryMap_Canopy_Stress.png" width="950" alt="Interactive map showing potential GSOB-associated canopy stress in Marshall Canyon">
+</a>
+
+<p align="center">
+  <strong>Click the map to explore the interactive StoryMap.</strong>
+</p>
+
+<a href="https://storymaps.arcgis.com/stories/f582b99879e34633a820c8c3b82c0b20">
+  <img src="media/StoryMap_Biology.png" width="950" alt="StoryMap explaining goldspotted oak borer biology and field identification">
+</a>
+
+The StoryMap brings together cartography, interactive web mapping, environmental education, and scientific communication for technical and nontechnical audiences.
+
+---
+
+## Project Results
+
+### The Challenge
+
+Traditional GSOB surveys require biologists to physically inspect individual oak trees. In Marshall Canyon Regional Park, steep terrain, dense vegetation, poison oak, and hazardous standing dead trees restrict access beyond established trails.
+
+As of December 2025, county biologists had surveyed 152 oak trees, approximately 37% of which were classified as infested.
+
+### My Solution
+
+I integrated LiDAR-derived canopy height with multispectral vegetation-health measurements to identify areas of potential canopy stress across the landscape.
+
+The resulting polygons were evaluated against documented GSOB observations and used to guide field investigations through ArcGIS Field Maps.
+
+### Published Findings
+
+| Comparison group | Sample size | Mean distance to stress polygons |
+|---|---:|---:|
+| Confirmed GSOB observations | 57 | 8.86 m |
+| Random comparison points | 57 | 24.44 m |
+
+Confirmed GSOB observations had an approximately **64% shorter mean distance** to mapped canopy-stress polygons than random comparison points.
+
+Preliminary field investigations identified standing dead trees and possible D-shaped GSOB exit holes near selected modeled stress areas.
+
+The workflow provides a repeatable method for screening forest health and prioritizing field investigations beyond existing trail surveys.
+
+---
+
+## Python & Statistical Analysis
+
+**[Explore my Python notebook in Google Colab](https://colab.research.google.com/drive/1jxv2Gjkr7Q2VlinR7jrI0U5qugtJ_Xw9?usp=sharing)**
+
+I developed an exploratory remote sensing and statistical analysis workflow using Python, Google Earth Engine, and Google Colab.
+
+The notebook demonstrates raster processing, vegetation-index calculations, spatial proximity analysis, nonparametric statistical testing, data visualization, and research documentation.
+
+### Canopy Area Estimation
+
+<p align="center">
+  <img src="media/Colab_Canopy_Area.png" width="440" alt="Python-generated bar chart comparing total canopy area and potential canopy stress">
+</p>
+
+| Exploratory model metric | Result |
+|---|---:|
+| Total modeled canopy area | 169,687.91 m² |
+| Potential snag / stress canopy | 42,338.41 m² |
+| Canopy classified as potential stress | 24.95% |
+
+This analysis demonstrates how remote sensing classifications can be translated into quantitative area measurements for environmental monitoring.
+
+### Spatial Statistics
+
+<p align="center">
+  <img src="media/Colab_Statistical_Results.png" width="800" alt="Google Colab statistical output including mean and median distances and Mann-Whitney U test">
+</p>
+
+Compared distances from 123 confirmed GSOB observations and 123 randomly generated points to remotely identified canopy-stress polygons.
+
+| Metric | Confirmed GSOB | Random points |
+|---|---:|---:|
+| Sample size | 123 | 123 |
+| Mean distance | 8.99 m | 12.01 m |
+| Median distance | 4.51 m | 6.41 m |
+
+**Mann–Whitney U test**
+
+- U statistic: 6,469
+- Two-sided p-value: 0.049548
+
+The exploratory analysis identified a difference between the distance distributions at the conventional 0.05 significance threshold, subject to statistical assumptions and spatial sampling limitations.
+
+### Ethical Considerations & Documentation
+
+<p align="center">
+  <img src="media/Colab_Ethical_Considerations.png" width="460" alt="Google Colab documentation of field safety, ethical considerations, and interpretation limitations">
+</p>
+
+Documented field hazards, positional uncertainty, classification limitations, and responsible interpretation of remote sensing results.
+
+<details>
+<summary><strong>Model differences and notebook access requirements</strong></summary>
+
+The exploratory Google Colab model and the final ArcGIS Pro model represent different implementations of the canopy-stress workflow.
+
+The Colab results should not be interpreted as the same results reported in the published paper. Imagery, thresholds, processing methods, and analytical inputs may differ between implementations.
+
+The published paper reports the final proximity comparison descriptively and does not establish statistical significance.
+
+The notebook's reported count of GSOB observations within 10 meters requires further verification and is not used as a research finding here.
+
+Running the notebook requires Google Earth Engine authentication, an appropriately configured project, and access to the input datasets.
+
+Sharing the notebook does not automatically provide access to private Earth Engine assets. Readers may need to supply their own datasets and update the asset paths.
+
+</details>
+
+---
+
+## Presentations & Professional Engagement
+
+I have communicated my research and geospatial workflows to local government agencies, university faculty, scientific researchers, and GIS industry professionals through technical presentations, lightning talks, and panel discussions.
+
+### Orange County GIS Users Group — December 2026
+
+**Using LARIAC LiDAR to Monitor Forest Health in Los Angeles County Parks**
+
+<p align="center">
+  <img src="media/OC_GIS_Presentation.jpg" width="800" alt="Zhuba Goldenlamb presenting LiDAR canopy height modeling at the Orange County GIS Users Group">
+</p>
+
+Delivered a 20-minute technical presentation in Huntington Beach demonstrating how publicly available LiDAR point clouds can be processed in ArcGIS Pro to measure canopy height across an entire landscape.
+
+Following EagleView's demonstration of aerial imagery measurement tools, I demonstrated how the underlying point-cloud data can be transformed into landscape-scale analytical products.
+
+With Orange County joining LARIAC in 2026, the presentation generated discussions about adapting the workflow to citrus greening surveillance, urban forestry, tree planting, and natural resource management.
+
+### Esri User Conference — 2026
+
+**Remote Sensing of Goldspotted Oak Borer Canopy Stress in Marshall Canyon**
+
+<p align="center">
+  <img src="media/Esri_UC_Presentation.jpg" width="450" alt="Zhuba Goldenlamb presenting potential GSOB-associated canopy stress polygons at the Esri User Conference">
+</p>
+
+Delivered a lightning talk through the **Esri Young Professionals Network (YPN)** in San Diego, California.
+
+Presented how LiDAR, multispectral imagery, spatial analysis, and ArcGIS Field Maps can support invasive forest pest monitoring and targeted field investigations.
+
+### CSULB Master's Research Presentation — August 2026
+
+<p align="center">
+  <img src="media/CSULB_Masters_Presentation.jpg" width="800" alt="Zhuba Goldenlamb presenting master's research alongside his CSULB research team">
+</p>
+
+Presented our collaborative master's research to university faculty, graduate students, GIS professionals, and Los Angeles County project partners.
+
+My presentation focused on LiDAR-derived canopy height, multispectral canopy-stress detection, spatial proximity analysis, and field validation.
+
+### CalGIS — Conference Presentation & Panel Discussion
+
+<p align="center">
+  <img src="media/CalGIS_Presentation.PNG" width="330" alt="Zhuba Goldenlamb presenting a Sentinel-2 NDVI workflow at CalGIS">
+  <img src="media/CalGIS_Panel.jpg" width="420" alt="Zhuba Goldenlamb participating in a CalGIS panel discussion at Esri headquarters">
+</p>
+
+Presented a Sentinel-2 remote sensing workflow for evaluating post-wildfire vegetation recovery using NDVI and participated in a professional panel discussion at Esri headquarters in Redlands, California.
+
+These experiences represent my broader technical research and professional engagement with the California GIS community beyond the GSOB project.
+
+### ASPRS International Technical Symposium — October 2026
+
+**Remote Sensing of Goldspotted Oak Borer Canopy Stress in Marshall Canyon**
+
+<p align="center">
+  <a href="https://youtu.be/bNl9pBftW0M">
+    <img src="https://img.youtube.com/vi/bNl9pBftW0M/hqdefault.jpg" width="700" alt="Watch Zhuba Goldenlamb's recorded ASPRS research presentation">
+  </a>
+</p>
+
+<p align="center">
+  <strong>Click the thumbnail to watch my five-minute research presentation.</strong>
+</p>
+
+Presented my canopy-stress detection research at the international virtual symposium and participated in a technical discussion addressing LiDAR processing, spatial validation, GPS positional uncertainty, and opportunities for individual-tree supervised machine learning.
+
+The broader collaborative research was subsequently published in the ISPRS Archives.
+
+### Upcoming: USC LA Geospatial Summit — February 2027
+
+Selected to deliver a lightning talk at the **2027 LA Geospatial Summit**, hosted by the University of Southern California Spatial Sciences Institute.
+
+The presentation will highlight regional LiDAR applications for forest health monitoring, followed by a live panel discussion with industry professionals.
+
+---
+
+## My Technical Contributions
+
+### Remote Sensing & GIS
+
+- Acquired high-density LARIAC LiDAR point clouds through USGS.
+- Processed LAS datasets and generated terrain, surface, and canopy-height models in ArcGIS Pro.
+- Calculated vegetation indices from multispectral aerial imagery.
+- Developed a landscape-scale canopy-stress detection workflow.
+- Explored watershed-segmented individual-tree crowns.
+- Adapted analytical methods to accommodate GPS positional uncertainty.
 
 ### Programming & Statistical Analysis
 
-- Developed exploratory remote sensing workflows using Python and Google Earth Engine in Google Colab.
-- Generated canopy-stress polygons and calculated spatial proximity measurements.
-- Evaluated distance distributions using summary statistics and a two-sided Mann–Whitney U test.
-- Created statistical visualizations and documented analytical limitations.
+- Developed exploratory Python and Google Earth Engine workflows.
+- Generated canopy-stress polygons and quantitative area measurements.
+- Calculated spatial proximity measurements and summary statistics.
+- Applied the Mann–Whitney U test during exploratory model development.
+- Created statistical visualizations and documented methodological limitations.
 
 ### Field Data Collection
 
 - Configured a custom ArcGIS Field Maps application.
-- Conducted preliminary field investigations of remotely identified canopy-stress areas.
-- Recorded GPS-referenced observations and photographs.
-- Evaluated potential sources of classification error and opportunities for model refinement.
+- Conducted preliminary field investigations.
+- Collected GPS-referenced observations and photographs.
+- Evaluated potential classification errors and opportunities for model refinement.
 
 ### Project Management & Communication
 
 - Collaborated with Los Angeles County biologists to address operational monitoring needs.
-- Used Kanban to manage research tasks, deadlines, and deliverables.
-- Developed maps, technical documentation, and a public-facing ArcGIS StoryMap.
+- Used Kanban to manage tasks, deadlines, and research deliverables.
+- Developed interactive maps, technical documentation, and a public-facing StoryMap.
 - Supported project handoff through documented workflows and analytical outputs.
-- Presented research at academic conferences, professional GIS meetings, and technical panel discussions.
-- Coauthored a peer-reviewed scientific publication.
+- Coauthored a peer-reviewed research publication.
+- Presented technical findings at professional conferences and academic events.
 
 ## Technical Workflow
 
@@ -113,7 +278,7 @@ The open-access publication includes the complete research methodology, results,
 
 | Dataset | Source | Resolution / Density |
 |---|---|---|
-| Airborne LiDAR point cloud | LARIAC / USGS, 2023–2024 | ~18.9 points/m² |
+| Airborne LiDAR | LARIAC / USGS, 2023–2024 | ~18.9 points/m² |
 | Nominal LiDAR point spacing | LARIAC / USGS | ~23 cm |
 | Multispectral aerial imagery | USDA NAIP, 2024 | 60 cm |
 | Canopy Height Model (derived) | ArcGIS Pro | 1 m |
@@ -123,7 +288,7 @@ Downloaded nine LiDAR tiles through the USGS National Map Downloader, converted 
 
 ### 2. Canopy Height Modeling
 
-Used the LAS Dataset To Raster tool in ArcGIS Pro to generate two elevation surfaces.
+Generated two elevation surfaces using the LAS Dataset To Raster tool in ArcGIS Pro.
 
 | Raster | Point selection | Binning method |
 |---|---|---|
@@ -132,11 +297,9 @@ Used the LAS Dataset To Raster tool in ArcGIS Pro to generate two elevation surf
 
 Both surfaces were generated at a 1-meter cell size.
 
-**Canopy Height Model:**
-
 `CHM = DSM − DTM`
 
-Subtracting ground elevation from surface elevation removes the influence of underlying terrain, allowing vegetation height to be measured consistently across the canyon.
+Subtracting ground elevation from surface elevation produces a height-above-ground raster, allowing vegetation height to be measured across variable terrain.
 
 ### 3. Multispectral Image Analysis
 
@@ -144,291 +307,61 @@ Calculated the Normalized Difference Vegetation Index (NDVI) using red and near-
 
 `NDVI = (NIR − Red) / (NIR + Red)`
 
-NDVI provides a measure of vegetation greenness that can help identify areas of reduced vegetation vigor.
-
 ### 4. Canopy Stress Detection
 
-Combined two structural and spectral criteria:
+Combined structural and spectral thresholds:
 
-- **CHM > 5 m:** Identify tall canopy as a proxy for mature trees.
-- **NDVI < 0.30:** Identify areas of reduced vegetation greenness.
+- **CHM > 5 m:** Tall canopy as a proxy for mature trees.
+- **NDVI < 0.30:** Reduced vegetation greenness.
 
 Qualifying pixels were grouped into polygons representing potential canopy-stress areas.
 
 ### 5. Spatial Evaluation
 
-Calculated nearest distances between confirmed GSOB observations and mapped canopy-stress polygons.
-
-Compared these distances with randomly generated points to evaluate whether documented GSOB observations were spatially associated with remotely identified canopy stress.
+Calculated distances from confirmed GSOB observations to the nearest canopy-stress polygons and compared them with distances from randomly generated points.
 
 ### 6. Field Verification
 
-Published the modeled canopy-stress polygons to ArcGIS Online and configured an ArcGIS Field Maps application for field navigation and GPS-referenced observations.
-
-Field investigations helped evaluate the model's practical utility and identify opportunities for threshold refinement.
-
-## Python & Statistical Analysis
-
-**[View my Python notebook in Google Colab](https://colab.research.google.com/drive/1jxv2Gjkr7Q2VlinR7jrI0U5qugtJ_Xw9?usp=sharing)**
-
-I developed an exploratory Python workflow using Google Earth Engine and Google Colab to investigate alternative canopy-stress classifications and statistically evaluate their spatial relationships with confirmed GSOB observations.
-
-The notebook demonstrates:
-
-- Remote sensing and raster processing
-- Vegetation-index calculations
-- Canopy-height filtering
-- Raster-to-vector conversion
-- Spatial proximity analysis
-- Nonparametric statistical testing
-- Quantitative data visualization
-- Research documentation and ethical interpretation
-
-### Canopy Area Estimation
-
-<p align="center">
-  <img src="media/Colab_Canopy_Area.png" width="650" alt="Python bar chart comparing total canopy area and canopy classified as potential snag or stress">
-</p>
-
-*Canopy area calculations and visualization generated in Google Colab.*
-
-The exploratory model quantified the area of canopy meeting the selected structural and spectral criteria.
-
-| Metric | Exploratory Colab result |
-|---|---:|
-| Total modeled canopy area | 169,687.91 m² |
-| Potential snag / stress canopy | 42,338.41 m² |
-| Percentage classified as potential stress | 24.95% |
-
-This demonstrates how remotely sensed classifications can be translated into quantitative measurements for environmental monitoring and resource management.
-
-### Statistical Validation
-
-<p align="center">
-  <img src="media/Colab_Statistical_Results.png" width="850" alt="Google Colab output showing spatial proximity statistics and Mann-Whitney U test results">
-</p>
-
-*Python-generated proximity statistics and Mann–Whitney U test results.*
-
-The exploratory notebook compared 123 confirmed GSOB observations with 123 randomly generated points.
-
-| Metric | Confirmed GSOB | Random points |
-|---|---:|---:|
-| Sample size | 123 | 123 |
-| Mean distance to stress polygons | 8.99 m | 12.01 m |
-| Median distance to stress polygons | 4.51 m | 6.41 m |
-
-**Mann–Whitney U test:**
-
-- U statistic: 6,469
-- Two-sided p-value: 0.049548
-
-The test indicated a difference between the distance distributions at the conventional 0.05 significance threshold, subject to the assumptions of the statistical test and spatial sampling design.
-
-### Ethical Considerations & Research Documentation
-
-<p align="center">
-  <img src="media/Colab_Ethical_Considerations.png" width="800" alt="Research notebook documenting field hazards, ethical considerations, validation methods, and interpretation limitations">
-</p>
-
-*Documentation of field safety, methodological decisions, and responsible interpretation of remote sensing outputs.*
-
-The notebook also documents field hazards, positional uncertainty, threshold limitations, and the importance of distinguishing remotely identified canopy stress from confirmed pest infestation.
-
-This documentation supports transparent interpretation and reproducibility of the research.
-
-<details>
-<summary><strong>Model differences and notebook access requirements</strong></summary>
-
-The exploratory Google Colab model and the final ArcGIS Pro model represent different implementations of the canopy-stress workflow.
-
-The Colab results shown above should not be interpreted as the same results reported in the published paper. Imagery, thresholds, processing methods, and analytical inputs may differ between implementations.
-
-The published paper reports the final proximity comparison descriptively.
-
-Running the notebook requires Google Earth Engine authentication, an appropriately configured project, and access to the input datasets.
-
-Sharing the notebook does not automatically provide access to private Earth Engine assets. Readers may need to supply their own datasets and update the asset paths.
-
-</details>
+Published canopy-stress polygons to ArcGIS Online and configured an ArcGIS Field Maps application for field navigation, observations, and photographic documentation.
 
 ## Interpretation & Limitations
 
-The workflow identifies potential GSOB-associated canopy stress, not confirmed infestation of individual trees.
+The workflow identifies potential GSOB-associated canopy stress rather than confirmed infestation of individual trees.
 
-Important considerations include:
+Vegetation stress can result from multiple environmental factors. GPS uncertainty, imagery acquisition dates, sampling coverage, and classification thresholds influence the interpretation of results.
 
-- Vegetation stress may result from drought, other pests, disease, or environmental conditions.
-- GPS positional uncertainty affects comparisons between field observations and individual tree crowns.
-- Imagery and field-survey acquisition dates may differ.
-- Classification thresholds influence the resulting mapped areas.
-- Random comparison points are not confirmed healthy trees.
-- Statistical associations do not establish causation or individual-tree classification accuracy.
+Random comparison points are not confirmed healthy trees, and spatial association does not establish causation or individual-tree classification accuracy.
 
 ### Why Canopy-Cluster Analysis?
 
 I explored individual-tree classification using watershed-segmented canopy polygons.
 
-However, the available field observations had approximately 1.5–7.6 meters of GPS positional uncertainty. This could incorrectly associate an infestation observation with a neighboring tree crown.
+However, the available field observations had approximately 1.5–7.6 meters of GPS positional uncertainty, which could incorrectly associate infestation observations with neighboring tree crowns.
 
-I therefore conducted the analysis at the canopy-cluster scale, aligning the spatial precision of the analytical workflow with the quality of the available reference observations.
-
-This allowed the project to make use of the County's existing field data without introducing unreliable individual-tree training labels.
-
-## Presentations & Professional Engagement
-
-### Public-Facing ArcGIS StoryMap
-
-**Geospatial Methods to Map and Monitor Goldspotted Oak Borer**
-
-I developed a public-facing ArcGIS StoryMap to communicate our research methods, interactive maps, biological context, and findings to both technical and nontechnical audiences.
-
-<a href="https://storymaps.arcgis.com/stories/f582b99879e34633a820c8c3b82c0b20">
-  <img src="media/StoryMap_Canopy_Stress.png" width="900" alt="Interactive StoryMap showing potential GSOB-associated canopy stress polygons and confirmed field observations in Marshall Canyon">
-</a>
-
-*Interactive canopy-stress mapping and field observations in Marshall Canyon.*
-
-<a href="https://storymaps.arcgis.com/stories/f582b99879e34633a820c8c3b82c0b20">
-  <img src="media/StoryMap_Biology.png" width="900" alt="ArcGIS StoryMap explaining goldspotted oak borer biology with field photographs">
-</a>
-
-*Communicating the biology and ecological impacts of an invasive forest pest through visual storytelling.*
-
-**[Explore the interactive ArcGIS StoryMap](https://storymaps.arcgis.com/stories/f582b99879e34633a820c8c3b82c0b20)**
-
-The StoryMap combines scientific communication, cartography, interactive web mapping, and environmental education.
-
----
-
-### Orange County GIS Users Group — December 2026
-
-**Using LARIAC LiDAR to Monitor Forest Health in Los Angeles County Parks**
-
-<p align="center">
-  <img src="media/OC_GIS_Presentation.jpg" width="800" alt="Zhuba Goldenlamb presenting a LiDAR-derived canopy height workflow to the Orange County GIS Users Group">
-</p>
-
-*Presenting at the Orange County GIS Users Group meeting in Huntington Beach, California.*
-
-Delivered a 20-minute technical presentation demonstrating how publicly available LiDAR point clouds can be processed in ArcGIS Pro to measure canopy height across an entire landscape.
-
-Following EagleView's demonstration of aerial imagery measurement tools, I demonstrated how the underlying point-cloud data could be transformed into landscape-scale analytical products.
-
-With Orange County joining LARIAC in 2026, the presentation generated discussions about adapting the workflow to citrus greening surveillance, urban tree monitoring, and natural resource management.
-
-The event also provided opportunities to connect with GIS professionals working in conservation, tree planting, urban forestry, and local government.
-
----
-
-### ASPRS International Technical Symposium — October 2026
-
-**Remote Sensing of Goldspotted Oak Borer Canopy Stress in Marshall Canyon**
-
-[![Watch my ASPRS research presentation](https://img.youtube.com/vi/bNl9pBftW0M/hqdefault.jpg)](https://youtu.be/bNl9pBftW0M)
-
-*Click the thumbnail to watch my recorded five-minute research presentation.*
-
-Presented my canopy-stress detection research at the international virtual symposium and participated in a technical panel discussion.
-
-The presentation and discussion addressed:
-
-- High-resolution LiDAR and multispectral image processing
-- Canopy-stress detection and spatial validation
-- GPS positional uncertainty
-- Canopy-cluster versus individual-tree analysis
-- Opportunities for supervised machine learning
-
-The broader collaborative research was subsequently published in the ISPRS Archives.
-
----
-
-### CSULB Master's Research Presentation — August 2026
-
-<p align="center">
-  <img src="media/CSULB_Masters_Presentation.jpg" width="800" alt="Zhuba Goldenlamb presenting master's research alongside his CSULB research team">
-</p>
-
-*Presenting our collaborative master's research at California State University, Long Beach.*
-
-Presented research findings to university faculty, graduate students, GIS professionals, and Los Angeles County project partners.
-
-My portion focused on LiDAR-derived canopy-height modeling, multispectral canopy-stress detection, spatial proximity analysis, and preliminary field validation.
-
----
-
-### Esri User Conference — 2026
-
-**Remote Sensing of Goldspotted Oak Borer Canopy Stress in Marshall Canyon**
-
-<p align="center">
-  <img src="media/Esri_UC_Presentation.jpg" width="450" alt="Zhuba Goldenlamb presenting GSOB canopy-stress mapping at the Esri User Conference">
-</p>
-
-*Presenting potential GSOB-associated canopy-stress polygons at the Esri User Conference in San Diego, California.*
-
-Delivered a lightning talk through the **Esri Young Professionals Network (YPN)**, demonstrating how LiDAR, multispectral imagery, spatial analysis, and ArcGIS Field Maps can support invasive forest pest monitoring.
-
-Highlighted the practical application of ArcGIS Pro for transforming high-resolution remote sensing data into useful analytical products for Los Angeles County biologists.
-
----
-
-### CalGIS — Conference Presentation & Panel Discussion
-
-<p align="center">
-  <img src="media/CalGIS_Presentation.PNG" width="330" alt="Zhuba Goldenlamb presenting a Sentinel-2 NDVI workflow at CalGIS">
-  <img src="media/CalGIS_Panel.jpg" width="420" alt="Zhuba Goldenlamb participating in a professional panel discussion at CalGIS">
-</p>
-
-*Presenting remote sensing research and participating in a professional panel discussion at Esri headquarters in Redlands, California.*
-
-Presented a Sentinel-2 remote sensing workflow for evaluating post-wildfire vegetation recovery using NDVI.
-
-Also participated in a professional panel discussion, engaging with the California geospatial community.
-
-These experiences demonstrate my broader ability to communicate technical GIS methodologies and participate in professional discussions beyond the GSOB research project.
-
----
-
-### Upcoming: USC LA Geospatial Summit — February 2027
-
-Selected to deliver a lightning talk at the 2027 LA Geospatial Summit, hosted by the University of Southern California Spatial Sciences Institute.
-
-The presentation will highlight the application of regional LiDAR and multispectral imagery to forest health monitoring, followed by a panel discussion with industry professionals.
+I therefore conducted the analysis at the canopy-cluster scale, matching the analytical approach to the quality of the available field data.
 
 ## Tools & Technical Skills
 
 | Technical area | Tools and capabilities |
 |---|---|
-| GIS & Spatial Analysis | ArcGIS Pro, ArcGIS Online, spatial proximity analysis, raster analysis |
-| Remote Sensing | LiDAR point clouds, LAS datasets, NAIP, NDVI, canopy-height modeling |
+| GIS & Spatial Analysis | ArcGIS Pro, ArcGIS Online, raster analysis, spatial proximity |
+| Remote Sensing | LiDAR, LAS datasets, NAIP, NDVI, canopy-height modeling |
 | Programming | Python, Google Colab, Google Earth Engine |
-| Statistical Analysis | Descriptive statistics, Mann–Whitney U testing, spatial validation |
-| Field Data Collection | ArcGIS Field Maps, GPS-referenced observations |
-| Cartography & Communication | ArcGIS StoryMaps, interactive web mapping, data visualization |
+| Statistics | Descriptive statistics, Mann–Whitney U testing, spatial validation |
+| Field Data Collection | ArcGIS Field Maps, GPS observations |
+| Cartography | ArcGIS StoryMaps, interactive mapping, data visualization |
 | Project Management | Kanban, technical documentation, stakeholder communication |
-| Research | Scientific writing, research publication, technical presentations |
+| Research | Scientific writing, publication, technical presentations |
 
 ## Future Research
 
 I am interested in advancing this research through **individual-tree supervised machine learning**.
 
-With accurately geolocated field observations and delineated tree crowns, future workflows could integrate:
+Future workflows could integrate LiDAR-derived crown segmentation, high-resolution multispectral imagery, crown-level spectral and structural metrics, and high-accuracy GPS observations to train supervised classifiers such as Random Forest.
 
-- LiDAR-derived individual-tree crown segmentation
-- High-resolution multispectral imagery
-- Crown-level spectral and structural metrics
-- High-accuracy GPS reference observations
-- Supervised classification algorithms such as Random Forest
-- Independent training and validation datasets
-
-Potential applications include invasive forest pest surveillance, urban tree inventories, ecological restoration monitoring, agricultural disease surveillance, and citrus greening (Huanglongbing) monitoring.
-
-The long-term objective is to advance landscape-scale canopy-stress screening toward more precise individual-tree classification.
+Potential applications include invasive forest pest surveillance, urban forestry, ecological restoration monitoring, agricultural disease surveillance, and citrus greening (Huanglongbing) monitoring.
 
 ## Acknowledgements
-
-Thank you to the project partners, research collaborators, and faculty who supported this work.
 
 **Los Angeles County Department of Parks and Recreation**
 
