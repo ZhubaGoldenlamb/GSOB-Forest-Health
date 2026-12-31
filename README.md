@@ -54,29 +54,6 @@ Hauser, K., **Goldenlamb, Z.**, and Sigala, H. (2026). Geospatial Approaches for
 
 ---
 
-## Interactive ArcGIS StoryMap
-
-**Geospatial Methods to Map and Monitor Goldspotted Oak Borer**
-
-I developed a public-facing StoryMap combining interactive maps, biological context, field photography, and research findings to communicate our work to technical and nontechnical audiences.
-
-<p align="center">
-  <a href="https://storymaps.arcgis.com/stories/f582b99879e34633a820c8c3b82c0b20">
-    <img src="media/StoryMap_Biology.png" width="45%" alt="Goldspotted oak borer biology and field identification">
-    <img src="media/StoryMap_Canopy_Stress.png" width="45%" alt="Interactive GIS mapping of potential GSOB-associated canopy stress in Marshall Canyon">
-  </a>
-</p>
-
-<p align="center">
-  <em>From understanding the invasive beetle to mapping its potential impacts across the landscape.</em>
-</p>
-
-<p align="center">
-  <strong>Click either image to explore the interactive StoryMap.</strong>
-</p>
-
----
-
 ## Project Overview & Results
 
 ### The Challenge
@@ -175,6 +152,29 @@ Running the notebook requires Google Earth Engine authentication, an appropriate
 Sharing the notebook does not automatically provide access to private Earth Engine assets. Readers may need to supply their own datasets and update the asset paths.
 
 </details>
+
+---
+
+## Interactive ArcGIS StoryMap
+
+**Geospatial Methods to Map and Monitor Goldspotted Oak Borer**
+
+I developed a public-facing StoryMap combining interactive maps, biological context, field photography, and research findings to communicate our work to technical and nontechnical audiences.
+
+<p align="center">
+  <a href="https://storymaps.arcgis.com/stories/f582b99879e34633a820c8c3b82c0b20">
+    <img src="media/StoryMap_Biology.png" width="45%" alt="Goldspotted oak borer biology and field identification">
+    <img src="media/StoryMap_Canopy_Stress.png" width="45%" alt="Interactive GIS mapping of potential GSOB-associated canopy stress in Marshall Canyon">
+  </a>
+</p>
+
+<p align="center">
+  <em>From understanding the invasive beetle to mapping its potential impacts across the landscape.</em>
+</p>
+
+<p align="center">
+  <strong>Click either image to explore the interactive StoryMap.</strong>
+</p>
 
 ---
 
