@@ -182,21 +182,18 @@ I developed a public-facing StoryMap combining interactive maps, biological cont
 
 I have communicated my research and geospatial workflows to government agencies, university faculty, scientific researchers, and GIS industry professionals through technical presentations, lightning talks, and panel discussions.
 
-### Orange County GIS Users Group — December 2026
-
-**Using LARIAC LiDAR to Monitor Forest Health in Los Angeles County Parks**
+### CalGIS — Conference Presentation & Panel Discussion — January 2026
 
 <p align="center">
-  <img src="media/OC_GIS_Presentation.jpg" width="750" alt="Zhuba Goldenlamb presenting LiDAR canopy height modeling to the Orange County GIS Users Group">
+  <img src="media/CalGIS_Presentation.PNG" width="37%" alt="Zhuba Goldenlamb presenting a Sentinel-2 NDVI workflow at CalGIS">
+  <img src="media/CalGIS_Panel.jpg" width="53%" alt="Zhuba Goldenlamb participating in a CalGIS panel discussion at Esri headquarters">
 </p>
 
-Delivered a 20-minute technical presentation in Huntington Beach demonstrating how publicly available LiDAR point clouds can be processed in ArcGIS Pro to measure canopy height across an entire landscape.
+Presented a Sentinel-2 remote sensing workflow for evaluating post-wildfire vegetation recovery using NDVI and participated in a professional panel discussion at Esri headquarters in Redlands, California.
 
-Following EagleView's demonstration of aerial imagery measurement tools, I demonstrated how the underlying point-cloud data could be transformed into landscape-scale analytical products.
+These experiences demonstrate my broader remote sensing research and professional engagement with the California GIS community beyond the GSOB project.
 
-The presentation generated discussions about adapting the workflow to citrus greening surveillance, urban forestry, tree planting, and natural resource management in Orange County.
-
-### Esri User Conference — 2026
+### Esri User Conference — July 2026
 
 **Remote Sensing of Goldspotted Oak Borer Canopy Stress in Marshall Canyon**
 
@@ -218,16 +215,19 @@ Presented our collaborative master's research to university faculty, graduate st
 
 My presentation focused on LiDAR-derived canopy height, multispectral canopy-stress detection, spatial proximity analysis, and field validation.
 
-### CalGIS — Conference Presentation & Panel Discussion
+### Orange County GIS Users Group — December 2026
+
+**Using LARIAC LiDAR to Monitor Forest Health in Los Angeles County Parks**
 
 <p align="center">
-  <img src="media/CalGIS_Presentation.PNG" width="37%" alt="Zhuba Goldenlamb presenting a Sentinel-2 NDVI workflow at CalGIS">
-  <img src="media/CalGIS_Panel.jpg" width="53%" alt="Zhuba Goldenlamb participating in a CalGIS panel discussion at Esri headquarters">
+  <img src="media/OC_GIS_Presentation.jpg" width="750" alt="Zhuba Goldenlamb presenting LiDAR canopy height modeling to the Orange County GIS Users Group">
 </p>
 
-Presented a Sentinel-2 remote sensing workflow for evaluating post-wildfire vegetation recovery using NDVI and participated in a professional panel discussion at Esri headquarters in Redlands, California.
+Delivered a 20-minute technical presentation in Huntington Beach demonstrating how publicly available LiDAR point clouds can be processed in ArcGIS Pro to measure canopy height across an entire landscape.
 
-These experiences demonstrate my broader remote sensing research and professional engagement with the California GIS community beyond the GSOB project.
+Following EagleView's demonstration of aerial imagery measurement tools, I demonstrated how the underlying point-cloud data could be transformed into landscape-scale analytical products.
+
+The presentation generated discussions about adapting the workflow to citrus greening surveillance, urban forestry, tree planting, and natural resource management in Orange County.
 
 ### Upcoming: USC LA Geospatial Summit — February 2027
 
@@ -316,19 +316,6 @@ However, the available field observations had approximately 1.5–7.6 meters of 
 
 I therefore conducted the analysis at the canopy-cluster scale, matching the analytical approach to the quality of the available field data.
 
-## Tools & Technical Skills
-
-| Technical area | Tools and capabilities |
-|---|---|
-| GIS & Spatial Analysis | ArcGIS Pro, ArcGIS Online, raster analysis, spatial proximity |
-| Remote Sensing | LiDAR, LAS datasets, NAIP, NDVI, canopy-height modeling |
-| Programming | Python, Google Colab, Google Earth Engine |
-| Statistics | Descriptive statistics, Mann–Whitney U testing, spatial validation |
-| Field Data Collection | ArcGIS Field Maps, GPS observations |
-| Cartography | ArcGIS StoryMaps, interactive mapping, data visualization |
-| Project Management | Kanban, technical documentation, stakeholder communication |
-| Research | Scientific writing, publication, technical presentations |
-
 ## Future Research
 
 I am interested in advancing this research through **individual-tree supervised machine learning**.
@@ -360,10 +347,6 @@ Potential applications include invasive forest pest surveillance, urban forestry
 ## Collaboration & Responsible Sharing
 
 This was a collaborative master's research project. The contributions described in this repository identify my individual role and technical workflow rather than attributing all team outputs to me.
-
-Partner-provided datasets, sensitive locations, and other restricted materials are not redistributed without authorization.
-
-The published research paper is available under the Creative Commons Attribution 4.0 International license.
 
 ---
 
